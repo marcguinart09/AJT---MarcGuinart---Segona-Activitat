@@ -1,0 +1,20 @@
+Exercici 1. 1.75/2
+  Per mostrar els perímetres per radis parells, i àrees per radis múltiples de 3, cal escriure-ho com:
+  llista_perimetres[::2] (sense posar el -1. Si poses el -1, no considera l'última posició)
+  llista_arees[::3]
+
+Exercici 2. 1.5/2
+  Per calcular la diferència de caràcters entre els noms, calia que ho fessis :
+  llargada_nom_final - llargada_nom_original
+
+    En el teu cas, has fet la diferència de llargadas entre "Anna" i "Joan", però calia que fessis la diferència entre " anna " i "Anna"; i entre "joan  " i "Joan"
+
+Exercici 3. 2/2
+
+Exercici 4. 2/2
+
+Jupyter: 1/1
+
+Github: 1/1
+
+Nota final: 9.25/10
